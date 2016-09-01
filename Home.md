@@ -27,3 +27,11 @@ cd /usr/lib
 sudo ln -s libpcre.so.1.2.7 libpcre.so.3
 sudo ldconfig
 ```
+
+## When Tests are failing
+
+it seems like some tests use the string representation of numbers, which are requrired in the english format:
+
+```
+LC_ALL=C mx su-tests
+```
