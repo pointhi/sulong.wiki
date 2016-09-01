@@ -1,6 +1,8 @@
-Arch installation tips:
+## Arch installation tips
 
-## some dependencies
+which are not included in the installation manual
+
+#### some dependencies
 
 ```
 sudo pacman -S mercurial pcre ruby
@@ -16,3 +18,10 @@ mx su-pulldeps
 yaourt -S gcc47
 ```
 
+#### add symlink for pcre
+
+```
+cd /usr/lib
+sudo ln -s libpcre.so.1.2.7 libpcre.so.3
+sudo ldconfig
+```
