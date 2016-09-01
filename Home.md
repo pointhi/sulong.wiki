@@ -12,7 +12,9 @@ sudo pacman -S mercurial pcre ruby
 mx su-pulldeps
 ```
 
-#### Instal gcc 4.7
+#### Install gcc 4.7
+
+gcc46 had some installation problems. Please check comments on archlinux.org about it.
 
 ```
 yaourt -S gcc47
