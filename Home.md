@@ -17,7 +17,7 @@ mx su-pulldeps
 gcc46 had some installation problems. Please check comments on archlinux.org about it.
 
 ```
-yaourt -S gcc47
+yaourt -S gcc47  # edit PKGBUILD and add "fortran" to "--enable-languages"
 ```
 
 #### add symlink for pcre
