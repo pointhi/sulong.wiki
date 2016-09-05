@@ -1,3 +1,3 @@
-* [Some basic Commands](../some-basic-commands)
-* [Installation](../Installation)
-* [Tips-and-Tricks](../Tips-and-Tricks)
+* [Some basic Commands](some-basic-commands)
+* [Installation](Installation)
+* [Tips-and-Tricks](Tips-and-Tricks)
