@@ -1,0 +1,29 @@
+#### compile .c file into .ll
+
+```
+mx su-clang -S -emit-llvm -o ../test/test.ll ../test/test.c
+```
+
+
+#### convert .ll to .bc
+
+```
+projects/com.oracle.truffle.llvm.tools/tools/llvm/bin/llvm-as ../test/test.ll
+```
+
+
+#### execute LLVM-IR or bitcode file
+
+```
+mx su-run ../test/test.ll
+```
+```
+mx su-run ../test/test.bc
+```
+---
+
+#### run tests
+
+```
+LC_ALL=C mx su-test
+```
