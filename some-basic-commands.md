@@ -4,23 +4,29 @@
 mx su-clang -S -emit-llvm -o ../test/test.ll ../test/test.c
 ```
 
-
 #### convert .ll to .bc
 
 ```
 projects/com.oracle.truffle.llvm.tools/tools/llvm/bin/llvm-as ../test/test.ll
 ```
 
-
 #### execute LLVM-IR or bitcode file
 
 ```
 mx su-run ../test/test.ll
 ```
+
 ```
 mx su-run ../test/test.bc
 ```
----
+
+#### analyse bitcode file
+
+http://www.llvm.org/releases/3.8.0/docs/BitCodeFormat.html
+
+```
+projects/com.oracle.truffle.llvm.tools/tools/llvm/bin/llvm-bcanalyzer ../test/test.bc -dump
+```
 
 #### run tests
 
