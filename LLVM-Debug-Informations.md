@@ -4,6 +4,8 @@ http://llvm.org/releases/3.4/docs/SourceLevelDebugging.html#c-c-struct-union-typ
 
 http://llvm.org/releases/3.8.0/docs/SourceLevelDebugging.html
 
+http://llvm.org/releases/3.2/docs/LangRef.html#metadata
+
 It seems like the metadata content/structure is defined by it's tag, which could change when the llvm verions changes. Sadly, I didn't found a documentation for 3.8, but it look like, for example the struct type is already described correctly in the doc of llvm 3.4
 
 ## Example
