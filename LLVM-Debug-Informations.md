@@ -6,6 +6,8 @@ http://llvm.org/releases/3.8.0/docs/SourceLevelDebugging.html
 
 http://llvm.org/releases/3.2/docs/LangRef.html#metadata
 
+https://github.com/llvm-mirror/llvm/blob/release_32/include/llvm/Support/Dwarf.h
+
 It seems like the metadata content/structure is defined by it's tag, which could change when the llvm verions changes. Sadly, I didn't found a documentation for 3.8, but it look like, for example the struct type is already described correctly in the doc of llvm 3.4
 
 ## Example
