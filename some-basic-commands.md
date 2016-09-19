@@ -20,6 +20,14 @@ mx su-run ../test/test.ll
 mx su-run ../test/test.bc
 ```
 
+#### simple metadata compile test
+
+```
+mx su-clang -S -emit-llvm -g -o ../test/test.ll ../test/test.c
+projects/com.oracle.truffle.llvm.tools/tools/llvm/bin/llvm-as ../test/test.ll
+mx su-run ../test/test.bc -Dsulong.Debug=true -Dsulong.Verbose=true
+```
+
 #### analyse bitcode file
 
 http://www.llvm.org/releases/3.8.0/docs/BitCodeFormat.html
