@@ -23,9 +23,10 @@ mx su-run ../test/test.bc
 #### simple metadata compile test
 
 ```
-mx su-clang -S -emit-llvm -g -o ../test/test.ll ../test/test.c
-projects/com.oracle.truffle.llvm.tools/tools/llvm/bin/llvm-as ../test/test.ll
-mx su-run ../test/test.bc -Dsulong.Debug=true -Dsulong.Verbose=true
+COMPILE_FILE="../test/test"
+mx su-clang -S -emit-llvm -g -o "$COMPILE_FILE.ll" "$COMPILE_FILE.c"
+projects/com.oracle.truffle.llvm.tools/tools/llvm/bin/llvm-as "$COMPILE_FILE.ll"
+mx su-run "$COMPILE_FILE.bc" -Dsulong.Debug=true -Dsulong.Verbose=true
 ```
 
 #### analyse bitcode file
