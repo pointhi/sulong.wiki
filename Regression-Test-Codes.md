@@ -58,3 +58,7 @@ int main () {
     return 0;
 }
 ```
+
+### References
+
+https://github.com/graalvm/sulong/commit/8cb35f46367d7ca114cd41e3b668fa81361d489b
