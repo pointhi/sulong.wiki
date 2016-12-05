@@ -9,6 +9,9 @@ mx su-clang -S -emit-llvm -o ../test/test.ll ../test/test.c
 ```
 projects/com.oracle.truffle.llvm.tools/tools/llvm/bin/llvm-as ../test/test.ll
 ```
+```
+cache/tools/llvm/bin/llvm-as ../test/test.ll
+```
 
 #### execute LLVM-IR or bitcode file
 
