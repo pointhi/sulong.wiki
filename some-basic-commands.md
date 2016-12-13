@@ -31,6 +31,12 @@ mx su-clang -S -emit-llvm -g -o "$COMPILE_FILE.ll" "$COMPILE_FILE.c"
 projects/com.oracle.truffle.llvm.tools/tools/llvm/bin/llvm-as "$COMPILE_FILE.ll"
 mx su-run "$COMPILE_FILE.bc" -Dsulong.Debug=true -Dsulong.Verbose=true
 ```
+```
+COMPILE_FILE="../test/test"
+mx su-clang -S -emit-llvm -g -o "$COMPILE_FILE.ll" "$COMPILE_FILE.c"
+cache/tools/llvm/bin/llvm-as "$COMPILE_FILE.ll"
+mx su-run "$COMPILE_FILE.bc" -Dsulong.Debug=true -Dsulong.Verbose=true
+```
 
 #### analyse bitcode file
 
