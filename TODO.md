@@ -1,0 +1,1 @@
+* Move MetadataVisitor into more appropriate package
