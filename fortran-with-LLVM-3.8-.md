@@ -1,1 +1,0 @@
-cmake -DCMAKE_CXX_COMPILER=/home/thomas/JKU/flang/clang/build/bin/clang++ -DCMAKE_C_COMPILER=/home/thomas/JKU/flang/clang/build/bin/clang -DCMAKE_Fortran_COMPILER=gfortran-4.7 -DTARGET_ARCHITECTURE=x86_64 -DTARGET_OS=Linux ..
