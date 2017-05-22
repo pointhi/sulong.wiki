@@ -94,3 +94,7 @@ declare void @fort_init(...) local_unnamed_addr
 !16 = !DILexicalBlockFile(scope: !9, file: !3, discriminator: 3)
 !17 = !DILocation(line: 3, column: 1, scope: !9)
 ```
+
+```
+mx su-run -Dsulong.DynamicNativeLibraryPath=/usr/local/lib/libflang.so fortran/hello_world.bc
+```
