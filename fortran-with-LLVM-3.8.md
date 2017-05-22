@@ -9,7 +9,7 @@ mkdir build && cd build
 cmake ..
 make -j 4
 sudo make install
-cd ..
+cd ../..
 ```
 
 ```bash
@@ -18,4 +18,5 @@ cd flang
 mkdir build && cd build
 cmake -DCMAKE_CXX_COMPILER=/home/thomas/JKU/flang/clang/build/bin/clang++  -DCMAKE_C_COMPILER=/home/thomas/JKU/flang/clang/build/bin/clang -DCMAKE_Fortran_COMPILER=flang -DTARGET_ARCHITECTURE=x86_64 -DTARGET_OS=Linux ..
 make -j 4
+sudo make install
 ```
