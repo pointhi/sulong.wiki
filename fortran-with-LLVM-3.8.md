@@ -34,11 +34,23 @@ program hello
   end
 ```
 
+#### compile fortran code to bitcode
+
 ```bash
 flang -S -emit-llvm -o fortran/hello_world.ll fortran/hello_world.f90
+sed -i "s/@MAIN_/@main/g" fortran/hello_world.ll # TODO: call target is named different?
+llvm-as fortran/hello_world.ll
 ```
 
-Results in the following LLVM-IR:
+#### Run compiled code
+
+```bash
+mx su-run -Dsulong.DynamicNativeLibraryPath=/usr/local/lib/libflang.so fortran/hello_world.bc
+```
+```
+ hello world
+```
+#### Resulting LLVM-IR
 
 ```llvm
 ; ModuleID = '/tmp/hello_world-2f94b2.ll'
@@ -93,8 +105,4 @@ declare void @fort_init(...) local_unnamed_addr
 !15 = !DILocation(line: 2, column: 1, scope: !16)
 !16 = !DILexicalBlockFile(scope: !9, file: !3, discriminator: 3)
 !17 = !DILocation(line: 3, column: 1, scope: !9)
-```
-
-```
-mx su-run -Dsulong.DynamicNativeLibraryPath=/usr/local/lib/libflang.so fortran/hello_world.bc
 ```
