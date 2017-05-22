@@ -20,3 +20,8 @@ cmake -DCMAKE_CXX_COMPILER=/home/thomas/JKU/flang/clang/build/bin/clang++  -DCMA
 make -j 4
 sudo make install
 ```
+
+```bash
+# echo "/usr/local/lib" >> /etc/ld.so.conf.d/locallib.conf
+sudo ldconfig
+```
