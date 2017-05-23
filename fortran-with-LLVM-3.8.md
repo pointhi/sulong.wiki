@@ -12,6 +12,13 @@ sudo make install
 cd ../..
 ```
 
+To cleanup the ```/usr/local/bin/``` directory a bit, we could remove some of them.
+```bash
+sudo rm /usr/local/bin/clang /usr/local/bin/clang++ /usr/local/bin/flang
+sudo rm /usr/local/bin/clang-cl sudo rm /usr/local/bin/clang-cpp
+sudo ln -s /usr/local/bin/clang-4.0 /usr/local/bin/flang
+```
+
 ```bash
 git clone https://github.com/flang-compiler/flang.git
 cd flang
