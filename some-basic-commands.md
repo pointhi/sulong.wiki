@@ -51,3 +51,10 @@ projects/com.oracle.truffle.llvm.tools/tools/llvm/bin/llvm-bcanalyzer ../test/te
 ```
 LC_ALL=C mx su-test
 ```
+
+## Compile and execute a script with lli as well as mx
+
+```
+TESTFILE=test/vararg/struct_float
+mx su-clang -S -emit-llvm -o "$TESTFILE.ll" "$TESTFILE.c" && llvm-as "$TESTFILE.ll" && (lli "$TESTFILE.bc" ; echo $?) && echo "###########################################################################" && (mx su-run "$TESTFILE.bc"; echo $?)
+```
