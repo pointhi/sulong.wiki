@@ -56,5 +56,8 @@ LC_ALL=C mx su-test
 
 ```
 TESTFILE=test/vararg/struct_float
+# C code
 mx su-clang -S -emit-llvm -o "$TESTFILE.ll" "$TESTFILE.c" && llvm-as "$TESTFILE.ll" && (lli "$TESTFILE.bc" ; echo $?) && echo "###########################################################################" && (mx su-run "$TESTFILE.bc"; echo $?)
+# C++11 code
+mx build && clang++ -std=c++11 -S -emit-llvm -o "$TESTFILE.ll" "$TESTFILE.cpp" && llvm-as "$TESTFILE.ll" && (lli "$TESTFILE.bc" ; echo $?) && echo "###########################################################################" && (mx su-run "$TESTFILE.bc"; echo $?)
 ```
