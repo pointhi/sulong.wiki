@@ -23,6 +23,17 @@ mx su-run ../test/test.ll
 mx su-run ../test/test.bc
 ```
 
+
+#### simple compile test
+
+```
+COMPILE_FILE="../test/test"
+clang -S -emit-llvm -o "$COMPILE_FILE.ll" "$COMPILE_FILE.c"
+llvm-as "$COMPILE_FILE.ll"
+mx lli "$COMPILE_FILE.bc" -Dsulong.Debug=true -Dsulong.Verbose=true; echo $=
+mx irbuilder-out "$COMPILE_FILE.bc"
+```
+
 #### simple metadata compile test
 
 ```
