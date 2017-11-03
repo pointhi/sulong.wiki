@@ -22,13 +22,13 @@ int main() {
     return 1;
   }
   if(__builtin_types_compatible_p(int*, const int *))  {
-    return 6;
+    return 1;
   }
   if(!__builtin_types_compatible_p(int*, int * const))  {
-    return 7;
+    return 1;
   }
   if(__builtin_types_compatible_p(int*, const int * const))  {
-    return 8;
+    return 1;
   }
   return 0;
 }
