@@ -45,6 +45,9 @@ int main() {
 * __builtin_nan
 * __builtin_nanf
 * __builtin_object_size
+* __builtin_abort
+* __builtin_dwarf_cfa
+* __builtin_cpu_supports
 
 * __builtin_va_start
 * __builtin_va_end
