@@ -35,7 +35,8 @@ int main() {
 ```
 * __builtin_frame_address
 * __builtin_offsetof (testcase added for now)
-*__builtin_choose_expr
+* __builtin_choose_expr
+* __builtin_trap
 
 * __builtin_va_start
 * __builtin_va_end
