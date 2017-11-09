@@ -34,4 +34,3 @@ int main() {
 }
 ```
 * __builtin_frame_address
-* __builtin_offsetof
