@@ -39,6 +39,8 @@ int main() {
 * __builtin_trap
 * __builtin_extract_return_addr
 * __builtin_inf
+* __builtin_huge_val
+* __builtin_huge_valf
 
 * __builtin_va_start
 * __builtin_va_end
