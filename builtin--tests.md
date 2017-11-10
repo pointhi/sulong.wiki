@@ -49,6 +49,7 @@ int main() {
 * __builtin_dwarf_cfa
 * __builtin_cpu_supports
 * __builtin_bfin_norm_fr1x32 (no idea what the instruction does)
+* __builtin_tlbw (no idea what the instruction does)
 
 * __builtin_va_start
 * __builtin_va_end
