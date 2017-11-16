@@ -46,6 +46,15 @@ mx irbuilder-out "$COMPILE_FILE.bc"
 llvm-as "$COMPILE_FILE.out.ll"
 ```
 
+#### metadata compile test
+
+```
+export CFLAGS="-g"
+export CPPFLAGS="-g"
+export CXXFLAGS="-g"
+mx irbuilder-test38
+```
+
 #### analyse bitcode file
 
 http://www.llvm.org/releases/3.8.0/docs/BitCodeFormat.html
